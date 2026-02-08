@@ -37,6 +37,9 @@ venv.bak/
 .env.*.local
 *.env
 
+# Security - Never commit these files
+COPY_ENV_SUCCESS.md
+
 # Jupyter Notebook
 .ipynb_checkpoints
 
